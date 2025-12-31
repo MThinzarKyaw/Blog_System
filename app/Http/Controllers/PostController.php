@@ -38,11 +38,4 @@ class PostController extends Controller
 
         return redirect()->route('dashboard')->with('success', 'Post created successfully!');
     }
-
-    public function index()
-    {
-        $posts = $this->postRepository->getAllPosts();
-
-        return view('dashboard', compact('posts'));
-    }
 }

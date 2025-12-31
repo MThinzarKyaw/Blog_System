@@ -46,8 +46,18 @@
                     @endif
                     <div class="card-body">
                         <h2 class="card-title h5 fw-bold">{{ $post->title }}</h2>
-                        <p class="text-muted small">
-                            By <strong>{{ $post->user->name }}</strong> | {{ $post->created_at->diffForHumans() }}
+                        <p class="text-muted small d-flex align-items-center">
+                            @if ($post->user->profile_image)
+                                <img src="{{ asset('uploads/profiles/' . $post->user->profile_image) }}"
+                                    class="rounded-circle me-2"
+                                    style="width: 32px; height: 32px; object-fit: cover; border: 1px solid #ddd;">
+                            @else
+                                <img src="https://ui-avatars.com/api/?name={{ urlencode($post->user->name) }}&background=random&color=fff"
+                                    class="rounded-circle me-2" style="width: 32px; height: 32px;">
+                            @endif
+                            <span>
+                                By <strong>{{ $post->user->name }}</strong> | {{ $post->created_at->diffForHumans() }}
+                            </span>
                         </p>
                         <p class="card-text">{{ $post->content }}</p>
 
@@ -56,8 +66,11 @@
                             <p class="small fw-bold">Comments ({{ $post->comments->count() }})</p>
                             @foreach ($post->comments as $comment)
                                 <div class="bg-light p-2 rounded mb-2 d-flex justify-content-between align-items-center">
-                                    <div class="small">
-                                        <strong>{{ $comment->user->name }}:</strong> {{ $comment->comment_text }}
+                                    <div class="small d-flex align-items-center">
+                                        <img src="https://ui-avatars.com/api/?name={{ urlencode($comment->user->name) }}&size=24"
+                                            class="rounded-circle me-2" style="width: 24px; height: 24px;">
+                                        <strong>{{ $comment->user->name }}:</strong>
+                                        <span class="ms-1">{{ $comment->comment_text }} </span>
                                     </div>
                                     @can('delete', $comment)
                                         <form action="{{ route('comments.destroy', $comment) }}" method="POST">
