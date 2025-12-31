@@ -1,0 +1,520 @@
+/* Override NavBar Bootstrap CSS */
+.navbar-fixed-bottom,
+.navbar-fixed-top {
+  position: fixed;
+  right: 0;
+  left: 0;
+  min-width: 970px;
+  z-index: 1030;
+}
+
+.navbar {
+  padding: 0;
+  flex-wrap: inherit;
+}
+
+.nav,
+.navbar-nav {
+  display: block;
+}
+
+.navbar-nav.navbar-right {
+  float: right;
+}
+
+.navbar-brand>img {
+  display: block;
+}
+
+.navbar-brand {
+  float: left;
+  line-height: 20px;
+  margin-left: -15px;
+  font-size: 18px;
+}
+
+.navbar-nav>li {
+  float: left;
+}
+
+.nav>li>a {
+  display: block;
+  position: relative;
+  line-height: 20px;
+  padding: 15px;
+}
+
+/* Override DropDown Bootstrap CSS */
+.dropdown-menu>li>a {
+  display: block;
+  clear: both;
+  line-height: 1.42857143;
+  padding: 3px 20px;
+  color: #333;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.dropdown-menu>li>a:hover,
+.dropdown-menu>li>a:focus {
+  color: #262626;
+  text-decoration: none;
+  background-color: #f5f5f5;
+}
+
+.dropdown-menu>.active>a,
+.dropdown-menu>.active>a:hover,
+.dropdown-menu>.active>a:focus {
+  color: #fff;
+  text-decoration: none;
+  background-color: #337ab7;
+  outline: 0;
+}
+
+.dropdown-menu[data-bs-popper] {
+  left: auto;
+  margin-top: 0;
+  font-size: 14px;
+}
+
+/* Override Table Bootstrap CSS */
+table {
+  border-spacing: 0;
+}
+
+.table-condensed>tbody>tr>td,
+.table-condensed>tbody>tr>th,
+.table-condensed>tfoot>tr>td,
+.table-condensed>tfoot>tr>th,
+.table-condensed>thead>tr>td,
+.table-condensed>thead>tr>th {
+  padding: 5px;
+}
+
+/* Override BreadCrumb Bootstrap CSS */
+.breadcrumb {
+  display: block;
+}
+
+.breadcrumb>li {
+  display: inline-block;
+}
+
+.breadcrumb>li+li:before {
+  padding: 0 5px;
+}
+
+/* Override ClearFix Bootstrap CSS */
+.btn-group-vertical>.btn-group:after,
+.btn-group-vertical>.btn-group:before,
+.btn-toolbar:after,
+.btn-toolbar:before,
+.clearfix:after,
+.clearfix:before,
+.container-fluid:after,
+.container-fluid:before,
+.container:after,
+.container:before,
+.dl-horizontal dd:after,
+.dl-horizontal dd:before,
+.form-horizontal .form-group:after,
+.form-horizontal .form-group:before,
+.modal-footer:after,
+.modal-footer:before,
+.modal-header:after,
+.modal-header:before,
+.nav:after,
+.nav:before,
+.navbar-collapse:after,
+.navbar-collapse:before,
+.navbar-header:after,
+.navbar-header:before,
+.navbar:after,
+.navbar:before,
+.pager:after,
+.pager:before,
+.panel-body:after,
+.panel-body:before,
+.row:after,
+.row:before {
+  display: table;
+  content: " ";
+}
+
+.btn-group-vertical>.btn-group:after,
+.btn-toolbar:after,
+.clearfix:after,
+.container-fluid:after,
+.container:after,
+.dl-horizontal dd:after,
+.form-horizontal .form-group:after,
+.modal-footer:after,
+.modal-header:after,
+.nav:after,
+.navbar-collapse:after,
+.navbar-header:after,
+.navbar:after,
+.pager:after,
+.panel-body:after,
+.row:after {
+  clear: both;
+}
+
+/* Override Modal Bootstrap CSS */
+.modal-header {
+  display: block;
+}
+
+.close {
+  float: right;
+  line-height: 1;
+  font-weight: 700;
+}
+
+button.close {
+  padding: 0;
+  border: 0;
+  background: 0 0;
+  -webkit-appearance: none;
+}
+
+.btn-close:focus {
+  box-shadow: none;
+}
+
+.modal-content,
+.modal-footer {
+  display: block;
+}
+
+/* Override Grid Bootstrap CSS */
+.col-lg-1,
+.col-lg-10,
+.col-lg-11,
+.col-lg-12,
+.col-lg-2,
+.col-lg-3,
+.col-lg-4,
+.col-lg-5,
+.col-lg-6,
+.col-lg-7,
+.col-lg-8,
+.col-lg-9,
+.col-md-1,
+.col-md-10,
+.col-md-11,
+.col-md-12,
+.col-md-2,
+.col-md-3,
+.col-md-4,
+.col-md-5,
+.col-md-6,
+.col-md-7,
+.col-md-8,
+.col-md-9,
+.col-sm-1,
+.col-sm-10,
+.col-sm-11,
+.col-sm-12,
+.col-sm-2,
+.col-sm-3,
+.col-sm-4,
+.col-sm-5,
+.col-sm-6,
+.col-sm-7,
+.col-sm-8,
+.col-sm-9,
+.col-xs-1,
+.col-xs-10,
+.col-xs-11,
+.col-xs-12,
+.col-xs-2,
+.col-xs-3,
+.col-xs-4,
+.col-xs-5,
+.col-xs-6,
+.col-xs-7,
+.col-xs-8,
+.col-xs-9 {
+  position: relative;
+  min-height: 1px;
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+/* Override Bootstrap DatePicker CSS */
+.colorpicker-bs-popover {
+  border-radius: 4px;
+  z-index: 2500;
+}
+
+.colorpicker-bs-popover .popover-body {
+  margin-top: 1px;
+  padding: 0 4px;
+}
+
+label.colorpicker-panel i {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+
+.colorpicker-panel {
+  width: 43px;
+  height: 43px;
+  margin: 0;
+  margin-left: -33px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.colorpicker-swatches .colorpicker-swatch {
+  width: 21.6px;
+  height: 21.6px;
+  margin-top: 5px;
+  margin-right: 3px;
+  box-shadow: none;
+}
+
+.colorpicker-swatches .colorpicker-swatch:nth-of-type(7n+0) {
+  margin-right: 3px;
+}
+
+.colorpicker .colorpicker-saturation {
+  box-shadow: none;
+}
+
+.colorpicker-panel .colorpicker-input-addon:before {
+  background: none;
+}
+
+/* Override Some Bootstrap CSS */
+img {
+  vertical-align: middle;
+}
+
+a {
+  color: #337ab7;
+  text-decoration: none;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+ol,
+ul {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.label {
+  display: inline;
+  line-height: 1;
+  border-radius: 0.25em;
+  color: #fff;
+  text-align: center;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.pagination {
+  display: inline-block;
+  padding-left: 0;
+  border-radius: 4px;
+}
+
+.qb-pagination .page-link:focus {
+  box-shadow: none !important;
+}
+
+.tooltip.bs-tooltip-top .tooltip-arrow::before {
+  border-width: 12px 7px 0;
+  border-top-color: #00a6ff;
+}
+
+.tooltip.bs-tooltip-start .tooltip-arrow::before {
+  border-left-color: #00a6ff;
+}
+
+.tooltip.bs-tooltip-end .tooltip-arrow::before {
+  top: -8px;
+  border-right-color: #00a6ff;
+}
+
+.tooltip.bs-tooltip-bottom .tooltip-arrow::before {
+  border-bottom-color: #00a6ff;
+}
+
+.tooltip.top {
+  margin-top: -3px;
+  padding: 5px 0;
+}
+
+.message-error-days.hidden {
+  display: none;
+}
+
+.qb-w100 {
+  width: 100px;
+}
+
+.h4,
+h4 {
+  font-size: 18px;
+}
+
+.h5,
+h5 {
+  font-size: 14px;
+}
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.h4,
+.h5,
+.h6,
+h4,
+h5,
+h6 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.carousel-inner>.item>a>img,
+.carousel-inner>.item>img,
+.img-responsive,
+.thumbnail a>img,
+.thumbnail>img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.radio-inline.disabled,
+.checkbox-inline.disabled,
+fieldset[disabled] .radio-inline,
+fieldset[disabled] .checkbox-inline {
+  cursor: not-allowed;
+}
+
+.ratio>* {
+  top: auto;
+  height: auto;
+}
+
+.btn.disabled,
+.btn[disabled],
+fieldset[disabled] .btn {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  cursor: not-allowed;
+  filter: alpha(opacity=65);
+  opacity: .65;
+  pointer-events: auto;
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  margin: 0;
+  color: inherit;
+  font: inherit;
+}
+
+.callout.callout-success {
+  color: #fff;
+  background-color: #00a65a;
+}
+
+.form-control:focus {
+  border-color: #66afe9;
+}
+
+.w50 {
+  width: 50px;
+}
+
+.w100 {
+  width: 100px;
+}
+
+.btn {
+  white-space: nowrap;
+}
+
+/* Override Responsive Bootstrap CSS */
+@media (min-width: 576px) {
+  .modal-dialog {
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .modal-dialog {
+    width: 600px;
+    margin: 30px auto;
+  }
+
+  .modal-content {
+    -webkit-box-shadow: 0 5px 15px rgb(0 0 0 / 50%);
+    box-shadow: 0 5px 15px rgb(0 0 0 / 50%);
+  }
+
+  .col-sm-1,
+  .col-sm-10,
+  .col-sm-11,
+  .col-sm-12,
+  .col-sm-2,
+  .col-sm-3,
+  .col-sm-4,
+  .col-sm-5,
+  .col-sm-6,
+  .col-sm-7,
+  .col-sm-8,
+  .col-sm-9 {
+    float: left;
+  }
+
+  .form-horizontal .control-label {
+    margin-bottom: 0;
+    padding-top: 7px;
+    text-align: right;
+  }
+}
+
+@media (min-width: 992px) {
+  .modal-lg {
+    width: 900px;
+  }
+
+  .col-md-1,
+  .col-md-10,
+  .col-md-11,
+  .col-md-12,
+  .col-md-2,
+  .col-md-3,
+  .col-md-4,
+  .col-md-5,
+  .col-md-6,
+  .col-md-7,
+  .col-md-8,
+  .col-md-9 {
+    float: left;
+  }
+}
